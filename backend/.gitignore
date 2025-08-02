@@ -1,0 +1,8 @@
+# Django .env file
+backend/.env
+
+# Python virtual environment
+env/
+
+# Node dependencies
+frontend/node_modules/
